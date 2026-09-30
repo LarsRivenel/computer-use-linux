@@ -26,6 +26,21 @@ Do not use this for remote browsers, websites, or headless automation when a bro
 
 Pick the install that matches how you will run this skill. You can use both.
 
+### Claude Code or Codex plugin
+
+```bash
+claude plugin marketplace add agent-sh/computer-use-linux
+claude plugin install computer-use-linux@computer-use-linux
+# or, in Codex:
+codex plugin marketplace add agent-sh/computer-use-linux
+codex plugin add computer-use-linux@computer-use-linux
+```
+
+The plugin registers the MCP server and downloads the pinned, sha256-verified
+release binaries on first start. It does not put `computer-use-linux` on
+`PATH`; shell commands in this skill need the CLI install below. Set
+`COMPUTER_USE_LINUX_BIN` to run a local build instead.
+
 ### Pi native tools
 
 ```bash
